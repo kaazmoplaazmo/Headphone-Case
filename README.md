@@ -1,2 +1,51 @@
 # Headphone-Case
 Its a 3d printable Headphone Case optimized for Noise 3, it also has 2 cable management systems and 2 storage compartments.
+
+I made it because sometimes i cant find my headphones, I added a cable management system because its a hassle to charge your headphones and it has 2 storage compartments for anything you can fit in there....
+
+
+Features:
+1. Headphone stand optimized for Noise 3 headphones.
+2. 2 Storage boxes for small stuff like earbuds.
+3. Cable management system for cables under 6mm diameter.
+4. 100% 3d printable.
+5. Vinyl design on the storage boxes because it looks cool.
+6. Daft Punk design on the stand also because its cool.
+7. Filament hinge.
+8. Tolerances.
+
+
+
+What was difficult: 
+Getting all the dimensions and tolerances right was a hassle and making the Daft Punk design took some time.
+
+
+Requirements:
+3D PRINTER with a build volume of atleast 100x 190 x 240 mm and Filament
+
+Printing:
+1. All parts are 3d printable.
+2. Print all files in the print folder SEPARATELY.
+3. DO NOT print the files in the dont print folder.
+
+
+
+
+
+
+Assembly:
+1. Place the main stand on a steady surface.
+2. Place both lids on their boxes and make sure the hinges align as the lids are made for different boxes.
+3. Take a piece of filament 1.75mm in diameter and 60mm in length.
+4. Thread it through the box hinges.
+5. Melt off the extra filament using a flat piece of metal.
+6. Do not melt the hinges.
+7. Repeat for the other box.
+
+
+All images are in the image folder.
+
+Thats all, please give feedback and enjoy the project :)
+
+
+
