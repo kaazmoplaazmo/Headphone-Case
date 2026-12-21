@@ -4,6 +4,9 @@ Its a 3d printable Headphone Case optimized for Noise 3, it also has 2 cable man
 I made it because sometimes i cant find my headphones, I added a cable management system because its a hassle to charge your headphones and it has 2 storage compartments for anything you can fit in there....
 
 
+<img width="1006" height="523" alt="image" src="https://github.com/user-attachments/assets/fac34f0d-8330-4a4d-83d1-5acb6b5d83b0" />
+
+
 Features:
 1. Headphone stand optimized for Noise 3 headphones.
 2. 2 Storage boxes for small stuff like earbuds.
@@ -51,6 +54,11 @@ Thats all, please give feedback and enjoy the project :)
 
 
 https://cad.onshape.com/documents/3d5cb1a38cfacd23ab5b9a58/w/abbd0876979bc9adf7f0aadb/e/40e68db4c74d2f312dd4184c?renderMode=0&uiState=6b2432960f555ad053c475c1   onshape file.
+
+
+
+
+<img width="612" height="733" alt="image" src="https://github.com/user-attachments/assets/d91f8e92-2ca9-4f55-89c2-b4ba967ee38f" />
 
 
 
