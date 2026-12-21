@@ -51,6 +51,7 @@ Printing:
 
 
 
+<img width="930" height="612" alt="image" src="https://github.com/user-attachments/assets/adb884bf-43cb-47ff-ac70-4702c38f6e36" />
 
 
 Assembly:
