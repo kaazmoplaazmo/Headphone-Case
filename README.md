@@ -31,7 +31,7 @@ Requirements:
 
 ## Bill of Materials (BOM)
 
-| Item | Quantity | Part number | Description | Unit Price (INR) | Total Price (INR) | Link | Notes |
+| Item | Quantity | Part number | Description | Unit Price (USD) | Total Price (USD) | Link | Notes |
 | :--- | :---: | :---: | :--- | :---: | :---: | :--- | :--- |
 | 1. Part 1 | 1 | 1 | Main case, containing headphone stand and box case | 0 | 0 | N/A | Printed using filament spool given below |
 | 2. Part 2 | 1 | 2 | Lid of right box | 0 | 0 | N/A | Printed using filament spool given below |
